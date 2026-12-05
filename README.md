@@ -1,6 +1,8 @@
 # dailynote
 
-A new Flutter project.
+Nama: Indria Olivia Br Sembiring
+
+NIM: 707012400076
 
 ## Getting Started
 
